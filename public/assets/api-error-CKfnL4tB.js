@@ -1,0 +1,1 @@
+function e(e,t=`操作失败，请稍后重试`){if(typeof e!=`object`||!e)return t;let n=e.response?.data?.error;if(typeof n?.message==`string`&&n.message.trim())return n.message;for(let e of Object.values(n?.fieldErrors??{})){let t=Array.isArray(e)?e.find(e=>typeof e==`string`&&e.trim()):void 0;if(t)return t}return t}export{e as t};

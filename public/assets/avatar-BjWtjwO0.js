@@ -1,0 +1,1 @@
+function e(e,t){return e||(t===`女`?`/assets/female-avatar-BcZv4FcP.jpg`:`/assets/male-avatar-DIpNP0EH.jpg`)}export{e as t};

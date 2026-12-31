@@ -1,0 +1,1 @@
+import{i as e}from"./utils-C0R940qe.js";function t(t){return e({method:`POST`,url:`/api/auth/login`,data:t})}function n(t){return e({method:`POST`,url:`/api/auth/register`,data:t})}function r(){return e({method:`GET`,url:`/api/auth/me`})}function i(t){return e({method:`PATCH`,url:`/api/auth/password`,data:t})}export{n as i,r as n,t as r,i as t};

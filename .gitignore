@@ -1,0 +1,6 @@
+.tmp/
+*.log
+access.log
+node_modules/
+.DS_Store
+data/app.json

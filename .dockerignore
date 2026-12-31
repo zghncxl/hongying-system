@@ -1,0 +1,6 @@
+.tmp
+*.log
+access.log
+.git
+node_modules
+test
